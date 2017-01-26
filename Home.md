@@ -1,1 +1,1 @@
-Welcome to the minix wiki!
+The MINIX 3 wiki can be found at http://wiki.minix3.org/ .
